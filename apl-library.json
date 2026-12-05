@@ -1,0 +1,20 @@
+{
+  "name": "ptvsd",
+  "package": "ptvsd",
+  "version": "1.0.0",
+  "title": "مكتبة ptvsd — مكتبة ptvsd للغة APL للغة APL",
+  "description": "مكتبة ptvsd للغة APL. كلمات عربية للغة APL تلف حزمة ptvsd.",
+  "entry": "ptvsd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ptvsd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ptvsd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ptvsd"
+}
